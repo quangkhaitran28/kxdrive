@@ -10,6 +10,7 @@ A Mac app that moves files between your computer, disks, memory cards and Google
 
 - **Uploads and downloads** many files side by side, picks up where it stopped if the network drops, and checks every file against Google's checksum.
 - **Client link**: one button gives you a link to the folder, even while it is still uploading. It always asks before making anything public.
+- **Paste a link**: copy a Google Drive link, choose “Download from a Drive Link…” in the menu bar, and it downloads to your Mac.
 - **Queue**: jobs run one after another. Drag to reorder them, or run one now.
 - **Memory cards**: pick the sessions and file types to copy, keep a second copy on a backup disk, zip only the RAW files for Drive. It can also eject the card when it is done.
 - **Updates itself** when you quit, and tells you when work is finished.
@@ -34,6 +35,7 @@ kXdrive là app cho Mac, chuyển tệp giữa máy tính, ổ cứng, thẻ nh�
 
 - **Tải lên, tải về** nhiều tệp cùng lúc, mất mạng thì nối tiếp, tệp nào cũng được so với bản gốc.
 - **Link gửi khách**: bấm một nút là có link, kể cả khi thư mục còn đang tải lên. App luôn hỏi lại trước khi mở quyền xem.
+- **Dán link để tải về**: copy link Google Drive, chọn “Dán link Drive để tải về…” trên thanh menu là tải về máy.
 - **Hàng chờ**: các việc chạy lần lượt, kéo để đổi thứ tự hoặc chạy ngay.
 - **Thẻ nhớ**: chọn buổi chụp và loại tệp, chép thêm sang ổ dự phòng, chỉ nén RAW khi lên Drive. App cũng có thể tự tháo thẻ khi xong.
 - **Tự cập nhật** khi bạn thoát app, và báo khi xong việc.
